@@ -1,0 +1,5 @@
+# Ignore local config with API keys
+config.js
+
+# Node (if used)
+node_modules/

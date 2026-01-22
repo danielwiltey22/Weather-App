@@ -1,0 +1,3 @@
+window.APP_CONFIG = {
+  API_KEY: '9925e386236845dd058df193e8e499fc'
+};

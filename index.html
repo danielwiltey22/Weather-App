@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Transparent Weather App</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<div class="app">
+			<h1>Weather by Area Code</h1>
+			<form id="searchForm" class="search">
+				<input id="zipInput" type="text" placeholder="Enter ZIP / area code or city" aria-label="area code" />
+				<select id="countrySelect" title="Country Code">
+					<option value="us">US</option>
+					<option value="ca">CA</option>
+					<option value="gb">GB</option>
+					<option value="au">AU</option>
+					<option value="" selected>Auto</option>
+				</select>
+				<button type="submit">Show Weather</button>
+			</form>
+
+			<div id="card" class="card hidden">
+				<div class="weather-header">
+					<img id="icon" alt="weather icon" />
+					<div>
+						<h2 id="location"></h2>
+						<p id="desc" class="muted"></p>
+					</div>
+				</div>
+				<div class="weather-main">
+					<div class="temp">
+						<span id="temp"></span>
+						<small id="feels"></small>
+					</div>
+					<div class="details">
+						<div>Humidity: <span id="humidity"></span>%</div>
+						<div>Wind: <span id="wind"></span> mph</div>
+					</div>
+				</div>
+			</div>
+
+			<p class="note">Place your OpenWeatherMap API key in <code>app.js</code> as <code>API_KEY</code>.</p>
+		</div>
+
+		<div id="weatherOverlay" class="overlay"></div>
+
+		<!-- Optional config: copy config.example.js -> config.js and set your key -->
+		<script src="config.js"></script>
+		<script src="app.js"></script>
+
+		<footer class="credit">Made By: Daniel Wiltey Marin County, California, USA</footer>
+	</body>
+</html>
+
